@@ -1,0 +1,22 @@
+# Data folder
+[dD][aA][tT][aA]/
+
+# Derived data
+DerivedData/
+
+# Libraries
+Libraries/
+
+# Obs
+.obsidian/
+
+# User preferences
+userPreferences.*/
+
+Project/Trash
+
+# System files
+.DS_Store
+ehthumbs.db
+Thumbs.db
+*.env
