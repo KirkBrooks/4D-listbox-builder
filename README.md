@@ -2,7 +2,7 @@
 
 A 4D component for creating and managing listboxes in the host 4D project.
 
-Work in progress.
+Work in progress. See [SCOPE.md](SCOPE.md) for what the component supports.
 
 ## License
 
